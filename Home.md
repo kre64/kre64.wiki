@@ -1,1 +1,1 @@
-Welcome to the kre64 wiki!
+Welcome to the kre64 wiki!fff
